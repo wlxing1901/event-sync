@@ -1,0 +1,12 @@
+numpy==1.23.5
+scipy==1.10.1
+matplotlib==3.7.1
+opencv-python-headless==4.8.0.76
+open3d==0.17.0
+dv==1.0.12
+pyyaml==6.0.1
+scikit-learn==1.2.2
+pandas==1.5.3
+flatbuffers==23.5.26
+lz4==4.3.2
+zstd==1.5.5.1

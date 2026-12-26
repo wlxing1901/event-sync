@@ -1,0 +1,11 @@
+--- a/src/esim_ssac.py
++++ b/src/esim_ssac.py
+@@ -101,7 +101,7 @@
+         R_calib = np.array(config["R"])
+         t_calib = np.array(config["t"])
+         t_calib = np.squeeze(t_calib)
+-        F_calib = np.linalg.inv(K1).transpose().dot(E_calib).dot(np.linalg.inv(K2))
++        F_calib = np.linalg.inv(K2).transpose().dot(E_calib).dot(np.linalg.inv(K1))
+ 
+     left_pcd_ball = esim_single_dvs_process(left_data_dir,
+                                             left_begin_time,

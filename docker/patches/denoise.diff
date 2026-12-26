@@ -1,0 +1,13 @@
+--- a/src/esim_ssac.py
++++ b/src/esim_ssac.py
+@@ -54,8 +54,9 @@
+ 
+     # remove noise left
+     logging.info("Radius oulier removal")
+-    # cl, ind = events_pcd.remove_radius_outlier(nb_points=filter_points, radius=filter_radius)
+     pcd_ball = events_pcd
++    if config.get("denoise", 0):
++        pcd_ball, _ = events_pcd.remove_radius_outlier(nb_points=filter_points, radius=filter_radius)
+     logging.info("Num of remained events: " + str(np.asarray(pcd_ball.points).shape[0]))
+     draw_pcd_open3d(pcd_ball, img_shape[0], img_shape[1])
+ 
